@@ -1,0 +1,57 @@
+.main-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-family: 'Arial', sans-serif;
+  background-color: #f0f0f0;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.title-container {
+  margin-bottom: 20px;
+}
+
+.game-container {
+  display: flex;
+  justify-content: space-between; 
+  width: 100%;
+}
+
+.player-container,
+.enemy-container {
+  flex: 1; /* This makes the player and enemy containers take equal space */
+  margin: 0 10px;
+  padding: 10px;
+  background-color: #fff;
+  border-radius: 5px;
+  box-shadow: 0 1px 5px rgba(0, 0, 0, 0.1);
+}
+/* centering the fire button between the player and enemy containers and making it a circle with a border */
+.fire-button-container {
+    display: flex;
+    align-items: center;
+    margin: 20px 0;
+}
+
+.fire-button-container button {
+  width: 70px;
+  height: 70px;
+  border: black 2px solid;
+  border-radius: 50%;
+  background-color: #df080c;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.fire-button-container button:hover {
+  background-color: #bd1717;
+}
+
+.message-container {
+  margin-top: 20px;
+  font-weight: bold;
+}
